@@ -16,6 +16,8 @@
 		2AE515AE28BAB3570013A32F /* Sample_AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE515AD28BAB3570013A32F /* Sample_AppTests.swift */; };
 		2AE515B828BAB3570013A32F /* Sample_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE515B728BAB3570013A32F /* Sample_AppUITests.swift */; };
 		2AE515BA28BAB3570013A32F /* Sample_AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE515B928BAB3570013A32F /* Sample_AppUITestsLaunchTests.swift */; };
+		2AE515C728BBB2280013A32F /* UserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE515C628BBB2270013A32F /* UserModel.swift */; };
+		2AE515C928BBBC750013A32F /* APICall.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE515C828BBBC750013A32F /* APICall.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -49,6 +51,8 @@
 		2AE515B328BAB3570013A32F /* Sample AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Sample AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		2AE515B728BAB3570013A32F /* Sample_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sample_AppUITests.swift; sourceTree = "<group>"; };
 		2AE515B928BAB3570013A32F /* Sample_AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sample_AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		2AE515C628BBB2270013A32F /* UserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserModel.swift; sourceTree = "<group>"; };
+		2AE515C828BBBC750013A32F /* APICall.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APICall.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -106,6 +110,8 @@
 				2AE5159F28BAB3570013A32F /* Assets.xcassets */,
 				2AE515A128BAB3570013A32F /* LaunchScreen.storyboard */,
 				2AE515A428BAB3570013A32F /* Info.plist */,
+				2AE515C628BBB2270013A32F /* UserModel.swift */,
+				2AE515C828BBBC750013A32F /* APICall.swift */,
 			);
 			path = "Sample App";
 			sourceTree = "<group>";
@@ -260,6 +266,8 @@
 			files = (
 				2AE5159B28BAB3530013A32F /* ViewController.swift in Sources */,
 				2AE5159728BAB3530013A32F /* AppDelegate.swift in Sources */,
+				2AE515C928BBBC750013A32F /* APICall.swift in Sources */,
+				2AE515C728BBB2280013A32F /* UserModel.swift in Sources */,
 				2AE5159928BAB3530013A32F /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
