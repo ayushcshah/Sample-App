@@ -1,5 +1,5 @@
 //
-//  APICall.swift
+//  NetworkRequest.swift
 //  Sample App
 //
 //  Created by Ayush Shah on 8/28/22.
@@ -7,13 +7,14 @@
 
 import Foundation
 
-class APICall{
+class NetworkRequest{
     
     let mainURL: String = "https://reqres.in/api/"
     let userURL: String = "users/"
     
+    static let networkRequest = NetworkRequest()
     
-    func getUser(with id: Int, completion:@escaping (UserResponse) -> ()) {
+    func getUser(with id: Int, completion:@escaping (User) -> ()) {
         guard let url = URL(string: mainURL + userURL + String(id)) else {
             print("Invalid url...")
             return
@@ -24,15 +25,15 @@ class APICall{
                 print("Error Parsing Json")
                 return
             }
-            print(response.data)
+            print(response.user)
             DispatchQueue.main.async {
-                completion(response)
+                completion(response.user)
             }
         }.resume()
         
     }
     
-    func getAllUsers(completion:@escaping (Users) -> ()) {
+    func getAllUsers(completion:@escaping ([User]) -> ()) {
         guard let url = URL(string: mainURL + userURL) else {
             print("Invalid url...")
             return
@@ -45,7 +46,7 @@ class APICall{
             }
             print(response)
             DispatchQueue.main.async {
-                completion(response)
+                completion(response.data)
             }
         }.resume()
         

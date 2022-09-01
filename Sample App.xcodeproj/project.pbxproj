@@ -9,7 +9,7 @@
 /* Begin PBXBuildFile section */
 		2AE5159728BAB3530013A32F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE5159628BAB3530013A32F /* AppDelegate.swift */; };
 		2AE5159928BAB3530013A32F /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE5159828BAB3530013A32F /* SceneDelegate.swift */; };
-		2AE5159B28BAB3530013A32F /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE5159A28BAB3530013A32F /* ViewController.swift */; };
+		2AE5159B28BAB3530013A32F /* UserViewControler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE5159A28BAB3530013A32F /* UserViewControler.swift */; };
 		2AE5159E28BAB3530013A32F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2AE5159C28BAB3530013A32F /* Main.storyboard */; };
 		2AE515A028BAB3570013A32F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2AE5159F28BAB3570013A32F /* Assets.xcassets */; };
 		2AE515A328BAB3570013A32F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2AE515A128BAB3570013A32F /* LaunchScreen.storyboard */; };
@@ -17,7 +17,8 @@
 		2AE515B828BAB3570013A32F /* Sample_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE515B728BAB3570013A32F /* Sample_AppUITests.swift */; };
 		2AE515BA28BAB3570013A32F /* Sample_AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE515B928BAB3570013A32F /* Sample_AppUITestsLaunchTests.swift */; };
 		2AE515C728BBB2280013A32F /* UserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE515C628BBB2270013A32F /* UserModel.swift */; };
-		2AE515C928BBBC750013A32F /* APICall.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE515C828BBBC750013A32F /* APICall.swift */; };
+		2AE515C928BBBC750013A32F /* NetworkRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE515C828BBBC750013A32F /* NetworkRequest.swift */; };
+		2AE515CD28BC51D20013A32F /* UserViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE515CC28BC51D20013A32F /* UserViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -41,7 +42,7 @@
 		2AE5159328BAB3530013A32F /* Sample App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Sample App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		2AE5159628BAB3530013A32F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		2AE5159828BAB3530013A32F /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		2AE5159A28BAB3530013A32F /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		2AE5159A28BAB3530013A32F /* UserViewControler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserViewControler.swift; sourceTree = "<group>"; };
 		2AE5159D28BAB3530013A32F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		2AE5159F28BAB3570013A32F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		2AE515A228BAB3570013A32F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -52,7 +53,8 @@
 		2AE515B728BAB3570013A32F /* Sample_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sample_AppUITests.swift; sourceTree = "<group>"; };
 		2AE515B928BAB3570013A32F /* Sample_AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sample_AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
 		2AE515C628BBB2270013A32F /* UserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserModel.swift; sourceTree = "<group>"; };
-		2AE515C828BBBC750013A32F /* APICall.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APICall.swift; sourceTree = "<group>"; };
+		2AE515C828BBBC750013A32F /* NetworkRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkRequest.swift; sourceTree = "<group>"; };
+		2AE515CC28BC51D20013A32F /* UserViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -105,13 +107,14 @@
 			children = (
 				2AE5159628BAB3530013A32F /* AppDelegate.swift */,
 				2AE5159828BAB3530013A32F /* SceneDelegate.swift */,
-				2AE5159A28BAB3530013A32F /* ViewController.swift */,
+				2AE5159A28BAB3530013A32F /* UserViewControler.swift */,
+				2AE515CC28BC51D20013A32F /* UserViewModel.swift */,
 				2AE5159C28BAB3530013A32F /* Main.storyboard */,
 				2AE5159F28BAB3570013A32F /* Assets.xcassets */,
 				2AE515A128BAB3570013A32F /* LaunchScreen.storyboard */,
 				2AE515A428BAB3570013A32F /* Info.plist */,
 				2AE515C628BBB2270013A32F /* UserModel.swift */,
-				2AE515C828BBBC750013A32F /* APICall.swift */,
+				2AE515C828BBBC750013A32F /* NetworkRequest.swift */,
 			);
 			path = "Sample App";
 			sourceTree = "<group>";
@@ -264,9 +267,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2AE5159B28BAB3530013A32F /* ViewController.swift in Sources */,
+				2AE5159B28BAB3530013A32F /* UserViewControler.swift in Sources */,
+				2AE515CD28BC51D20013A32F /* UserViewModel.swift in Sources */,
 				2AE5159728BAB3530013A32F /* AppDelegate.swift in Sources */,
-				2AE515C928BBBC750013A32F /* APICall.swift in Sources */,
+				2AE515C928BBBC750013A32F /* NetworkRequest.swift in Sources */,
 				2AE515C728BBB2280013A32F /* UserModel.swift in Sources */,
 				2AE5159928BAB3530013A32F /* SceneDelegate.swift in Sources */,
 			);

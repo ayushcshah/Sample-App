@@ -7,15 +7,14 @@
 
 import UIKit
 
-class ViewController: UIViewController {
-    
-    var users: [User] = []
+class UserViewControler: UIViewController {
     
     let cellReuseId = "cell"
     
-    @IBOutlet weak var myTableView: UITableView!
+    var users: [User] = []
+    var userViewDelegate: UserViewDelegate?
     
-    var apiCall: APICall = APICall()
+    @IBOutlet weak var myTableView: UITableView!
     
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -23,20 +22,19 @@ class ViewController: UIViewController {
         
         myTableView.delegate = self
         myTableView.dataSource = self
+        userViewDelegate = UserViewModel()
 
-        apiCall.getUser(with: 1){ userResponse in
-            print(userResponse)
-        }
-        
-        apiCall.getAllUsers{ users in
-            print(users)
-            self.users = users.data
-            self.myTableView.reloadData()
+        if let userViewDelegate = userViewDelegate {
+            userViewDelegate.getAllUsers { users in
+                self.users = users
+                self.myTableView.reloadData()
+                
+            }
         }
     }
 }
 
-extension ViewController: UITableViewDelegate, UITableViewDataSource{
+extension UserViewControler: UITableViewDelegate, UITableViewDataSource {
 
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
         return self.users.count
@@ -53,4 +51,3 @@ extension ViewController: UITableViewDelegate, UITableViewDataSource{
         print("You tapped cell number \(users[indexPath.row]).")
     }
 }
-

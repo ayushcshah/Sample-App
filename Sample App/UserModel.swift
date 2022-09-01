@@ -8,15 +8,19 @@
 import Foundation
 
 struct UserResponse: Codable{
-    let data: User
+    let user: User
     let support: Support
+    enum CodingKeys: String, CodingKey {
+        case user = "data"
+        case support
+    }
 }
 
 struct Support: Codable{
     let url: String
     let text: String
 }
-
+	
 struct User: Codable {
     var id :Int
     var email: String
