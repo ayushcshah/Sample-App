@@ -9,20 +9,17 @@ import UIKit
 
 class UserViewControler: UIViewController {
     
-    let cellReuseId = "cell"
+    let cellReuseId = "userCell"
     
     var users: [User] = []
-    var userViewDelegate: UserViewDelegate?
+    var userViewDelegate: UserViewDelegate? = UserViewModel()
     
     @IBOutlet weak var myTableView: UITableView!
     
     override func viewDidLoad() {
         super.viewDidLoad()
-        myTableView.register(UITableViewCell.self, forCellReuseIdentifier: cellReuseId)
-        
-        myTableView.delegate = self
         myTableView.dataSource = self
-        userViewDelegate = UserViewModel()
+
 
         if let userViewDelegate = userViewDelegate {
             userViewDelegate.getAllUsers { users in
@@ -34,20 +31,23 @@ class UserViewControler: UIViewController {
     }
 }
 
-extension UserViewControler: UITableViewDelegate, UITableViewDataSource {
+extension UserViewControler: UITableViewDataSource {
 
     func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
         return self.users.count
     }
     
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
-        
-        let cell = myTableView.dequeueReusableCell(withIdentifier: cellReuseId, for: indexPath)
-        cell.textLabel?.text = self.users[indexPath.row].firstName
+        let cell = myTableView.dequeueReusableCell(withIdentifier: cellReuseId, for: indexPath) as!
+                    UserTableViewCell
+        cell.configureCell(with: users[indexPath.row])
+        cell.userCellDelegate = self
         return cell
     }
-    
-    func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
-        print("You tapped cell number \(users[indexPath.row]).")
+}
+
+extension UserViewControler: UserCellDelegate {
+    func sendEmail(to user: User) {
+        print("Send Email to " + user.email)
     }
 }

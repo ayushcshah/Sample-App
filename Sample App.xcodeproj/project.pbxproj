@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		2ACCAA3F28C118D700C101E3 /* UserTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ACCAA3E28C118D700C101E3 /* UserTableViewCell.swift */; };
 		2AE5159728BAB3530013A32F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE5159628BAB3530013A32F /* AppDelegate.swift */; };
 		2AE5159928BAB3530013A32F /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE5159828BAB3530013A32F /* SceneDelegate.swift */; };
 		2AE5159B28BAB3530013A32F /* UserViewControler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE5159A28BAB3530013A32F /* UserViewControler.swift */; };
@@ -39,6 +40,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		2ACCAA3E28C118D700C101E3 /* UserTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserTableViewCell.swift; sourceTree = "<group>"; };
 		2AE5159328BAB3530013A32F /* Sample App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Sample App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		2AE5159628BAB3530013A32F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		2AE5159828BAB3530013A32F /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -82,6 +84,16 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		2ACCAA4028C1204100C101E3 /* User */ = {
+			isa = PBXGroup;
+			children = (
+				2ACCAA3E28C118D700C101E3 /* UserTableViewCell.swift */,
+				2AE5159A28BAB3530013A32F /* UserViewControler.swift */,
+				2AE515CC28BC51D20013A32F /* UserViewModel.swift */,
+			);
+			path = User;
+			sourceTree = "<group>";
+		};
 		2AE5158A28BAB3530013A32F = {
 			isa = PBXGroup;
 			children = (
@@ -107,8 +119,7 @@
 			children = (
 				2AE5159628BAB3530013A32F /* AppDelegate.swift */,
 				2AE5159828BAB3530013A32F /* SceneDelegate.swift */,
-				2AE5159A28BAB3530013A32F /* UserViewControler.swift */,
-				2AE515CC28BC51D20013A32F /* UserViewModel.swift */,
+				2ACCAA4028C1204100C101E3 /* User */,
 				2AE5159C28BAB3530013A32F /* Main.storyboard */,
 				2AE5159F28BAB3570013A32F /* Assets.xcassets */,
 				2AE515A128BAB3570013A32F /* LaunchScreen.storyboard */,
@@ -269,6 +280,7 @@
 			files = (
 				2AE5159B28BAB3530013A32F /* UserViewControler.swift in Sources */,
 				2AE515CD28BC51D20013A32F /* UserViewModel.swift in Sources */,
+				2ACCAA3F28C118D700C101E3 /* UserTableViewCell.swift in Sources */,
 				2AE5159728BAB3530013A32F /* AppDelegate.swift in Sources */,
 				2AE515C928BBBC750013A32F /* NetworkRequest.swift in Sources */,
 				2AE515C728BBB2280013A32F /* UserModel.swift in Sources */,
