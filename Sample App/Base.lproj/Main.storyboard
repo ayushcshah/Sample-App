@@ -8,19 +8,19 @@
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
-        <!--User View Controler-->
+        <!--Users View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="UserViewControler" customModule="Sample_App" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="UsersViewController" customModule="Sample_App" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
                         <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" allowsSelection="NO" rowHeight="100" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="aTo-gs-jOC">
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="100" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="aTo-gs-jOC">
                                 <rect key="frame" x="0.0" y="44" width="414" height="777"/>
                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                                 <prototypes>
-                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="userCell" rowHeight="100" id="zQO-yq-vLU" customClass="UserTableViewCell" customModule="Sample_App" customModuleProvider="target">
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" selectionStyle="blue" hidesAccessoryWhenEditing="NO" indentationLevel="1" indentationWidth="0.0" reuseIdentifier="userCell" rowHeight="100" id="zQO-yq-vLU" customClass="UsersTableViewCell" customModule="Sample_App" customModuleProvider="target">
                                         <rect key="frame" x="0.0" y="44.5" width="414" height="100"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="zQO-yq-vLU" id="4fq-lZ-FHM">
@@ -47,7 +47,7 @@
                                                     <state key="normal" title="Button"/>
                                                     <buttonConfiguration key="configuration" style="plain" title="Send Email"/>
                                                     <connections>
-                                                        <action selector="SendEmailTouchUp:" destination="zQO-yq-vLU" eventType="touchUpInside" id="xLg-P7-KgA"/>
+                                                        <action selector="sendEmailButtonAction:" destination="zQO-yq-vLU" eventType="touchUpInside" id="ipE-Pd-bgW"/>
                                                     </connections>
                                                 </button>
                                             </subviews>
@@ -104,6 +104,35 @@
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="95.652173913043484" y="138.61607142857142"/>
+        </scene>
+        <!--User View Controller-->
+        <scene sceneID="IcS-s9-G2c">
+            <objects>
+                <viewController storyboardIdentifier="userViewController" id="dFL-Ih-KrC" customClass="UserViewController" customModule="Sample_App" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="d7x-Oo-cCa">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Rpm-rT-Tgv">
+                                <rect key="frame" x="20" y="64" width="374" height="375"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="Rpm-rT-Tgv" secondAttribute="height" multiplier="374:375" id="2xo-rE-brH"/>
+                                    <constraint firstAttribute="height" constant="375" id="ZIG-uR-G6e"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="QbW-Uf-V1y"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="Rpm-rT-Tgv" firstAttribute="top" secondItem="QbW-Uf-V1y" secondAttribute="top" constant="20" id="3Vz-Hf-cbt"/>
+                            <constraint firstItem="QbW-Uf-V1y" firstAttribute="trailing" relation="lessThanOrEqual" secondItem="Rpm-rT-Tgv" secondAttribute="trailing" constant="20" id="91F-3r-b26"/>
+                            <constraint firstItem="Rpm-rT-Tgv" firstAttribute="leading" relation="lessThanOrEqual" secondItem="QbW-Uf-V1y" secondAttribute="leading" constant="20" id="Xps-ti-c63"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="nDm-wE-FnG" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1057.9710144927537" y="138.61607142857142"/>
         </scene>
     </scenes>
     <resources>

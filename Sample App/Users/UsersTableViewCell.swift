@@ -7,16 +7,18 @@
 
 import UIKit
 
-protocol UserCellDelegate: AnyObject{
+protocol UsersCellDelegate: AnyObject{
     func sendEmail(to user:User)
 }
 
-class UserTableViewCell: UITableViewCell {
-
+class UsersTableViewCell: UITableViewCell {
+//TODO: Convert Prototype to Nib File.
     @IBOutlet weak var profilePicture: UIImageView!
     @IBOutlet weak var firstNameLbl: UILabel!
-    @IBOutlet weak var lastNameLbl: UILabel!
-    weak var userCellDelegate: UserCellDelegate?
+    @IBOutlet weak var lastNameLbl: UILabel!// lblLastName
+    
+//TODO:    Make IBOutlet for the button and then programatically call Touch up from CellforRowat.
+    weak var usersCellDelegate: UsersCellDelegate?
     var user: User?
     
     func configureCell(with user: User) {
@@ -27,18 +29,15 @@ class UserTableViewCell: UITableViewCell {
     
     override func awakeFromNib() {
         super.awakeFromNib()
-        // Initialization code
     }
 
     override func setSelected(_ selected: Bool, animated: Bool) {
         super.setSelected(selected, animated: animated)
-
-        // Configure the view for the selected state
     }
-    @IBAction func SendEmailTouchUp(_ sender: Any) {
+    @IBAction func sendEmailButtonAction(_ sender: Any) {
         if let user = user,
-            let userCellDelegate = userCellDelegate {
-            userCellDelegate.sendEmail(to: user)
+            let usersCellDelegate = usersCellDelegate {
+            usersCellDelegate.sendEmail(to: user)
         }
     }    
 }
