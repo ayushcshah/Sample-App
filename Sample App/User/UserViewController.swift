@@ -9,9 +9,22 @@ import UIKit
 
 class UserViewController: UIViewController {
 
-    var user:User!
+    var user:User?
+    
+    @IBOutlet weak var imgProfile: SAImageView!
+    
     override func viewDidLoad() {
         super.viewDidLoad()
+        guard let user = user else {
+            print("User Not Found")
+            return
+        }
+        imgProfile.loadImageFrom(URL: user.avatar)
         print(user)
     }
+    
+    @IBAction func closeButtonClick(_ sender: Any) {
+        self.dismiss(animated: true, completion: nil)
+    }
+    
 }

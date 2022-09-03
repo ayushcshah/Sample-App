@@ -11,6 +11,7 @@
 		2ACCAA4428C2576E00C101E3 /* SAError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ACCAA4328C2576E00C101E3 /* SAError.swift */; };
 		2ACCAA4628C395B600C101E3 /* UserViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ACCAA4528C395B600C101E3 /* UserViewController.swift */; };
 		2ACCAA4928C395FA00C101E3 /* UserViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ACCAA4828C395FA00C101E3 /* UserViewModel.swift */; };
+		2ACCAA4B28C3B34400C101E3 /* SAImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ACCAA4A28C3B34400C101E3 /* SAImageView.swift */; };
 		2AE5159728BAB3530013A32F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE5159628BAB3530013A32F /* AppDelegate.swift */; };
 		2AE5159928BAB3530013A32F /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE5159828BAB3530013A32F /* SceneDelegate.swift */; };
 		2AE5159B28BAB3530013A32F /* UsersViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE5159A28BAB3530013A32F /* UsersViewController.swift */; };
@@ -47,6 +48,7 @@
 		2ACCAA4328C2576E00C101E3 /* SAError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SAError.swift; sourceTree = "<group>"; };
 		2ACCAA4528C395B600C101E3 /* UserViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserViewController.swift; sourceTree = "<group>"; };
 		2ACCAA4828C395FA00C101E3 /* UserViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserViewModel.swift; sourceTree = "<group>"; };
+		2ACCAA4A28C3B34400C101E3 /* SAImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SAImageView.swift; sourceTree = "<group>"; };
 		2AE5159328BAB3530013A32F /* Sample App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Sample App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		2AE5159628BAB3530013A32F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		2AE5159828BAB3530013A32F /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -143,6 +145,7 @@
 				2AE515A428BAB3570013A32F /* Info.plist */,
 				2AE515C628BBB2270013A32F /* UserModel.swift */,
 				2AE515C828BBBC750013A32F /* NetworkRequest.swift */,
+				2ACCAA4A28C3B34400C101E3 /* SAImageView.swift */,
 			);
 			path = "Sample App";
 			sourceTree = "<group>";
@@ -300,6 +303,7 @@
 				2AE515CD28BC51D20013A32F /* UsersViewModel.swift in Sources */,
 				2ACCAA4928C395FA00C101E3 /* UserViewModel.swift in Sources */,
 				2ACCAA3F28C118D700C101E3 /* UsersTableViewCell.swift in Sources */,
+				2ACCAA4B28C3B34400C101E3 /* SAImageView.swift in Sources */,
 				2AE5159728BAB3530013A32F /* AppDelegate.swift in Sources */,
 				2AE515C928BBBC750013A32F /* NetworkRequest.swift in Sources */,
 				2AE515C728BBB2280013A32F /* UserModel.swift in Sources */,

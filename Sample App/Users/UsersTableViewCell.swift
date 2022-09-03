@@ -13,7 +13,7 @@ protocol UsersCellDelegate: AnyObject{
 
 class UsersTableViewCell: UITableViewCell {
 //TODO: Convert Prototype to Nib File.
-    @IBOutlet weak var profilePicture: UIImageView!
+    @IBOutlet weak var profilePicture: SAImageView!
     @IBOutlet weak var firstNameLbl: UILabel!
     @IBOutlet weak var lastNameLbl: UILabel!// lblLastName
     
@@ -24,6 +24,7 @@ class UsersTableViewCell: UITableViewCell {
     func configureCell(with user: User) {
         self.firstNameLbl.text = user.firstName
         self.lastNameLbl.text = user.lastName
+        self.profilePicture.loadImageFrom(URL: user.avatar)
         self.user = user
     }
     
