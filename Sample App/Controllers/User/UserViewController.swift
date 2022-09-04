@@ -10,6 +10,7 @@ import UIKit
 class UserViewController: UIViewController {
 
     var user:User?
+    public static let storyboardId = "UserViewController"
     
     @IBOutlet weak var imgProfile: SAImageView!
     

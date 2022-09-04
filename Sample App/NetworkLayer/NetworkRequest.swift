@@ -45,29 +45,28 @@ class NetworkRequest{
     }
     
     func getAllUsers(completion:@escaping (Result<[User], Error>) -> ()) {
-        guard let url = URL(string: mainURL + userURL) else {
+        guard let url = URL(string: mainURL + userURL + "?per_page=12") else {
             print("Invalid url...")
             completion(.failure(SAValidationError.invalidURL))
             return
         }
         URLSession.shared.dataTask(with: url) { data, response, error in
             
+            
+            if let error = error {
+                completion(.failure(error))
+            }
+            
+            guard let data = data else {
+                completion(.failure(SAValidationError.dataNotFound))
+                return
+            }
             do {
-                if let error = error {
-                    completion(.failure(error))
-                }
-                
-                guard let data = data else {
-                    completion(.failure(SAValidationError.dataNotFound))
-                    return
-                }
-                
                 let response: Users = try JSONDecoder().decode(Users.self,
                                                                from: data)
                 print(response.data)
-                DispatchQueue.main.async {
-                    completion(.success(response.data))
-                }
+                completion(.success(response.data))
+                
             } catch{
                 completion(.failure(SAValidationError.keyNotFound))
             }
@@ -105,7 +104,7 @@ class NetworkRequest{
             else {
                 print("Raise Error. Invalid Data and Show Default Image")
                 DispatchQueue.main.async {
-                    completion(Result.failure(SAValidationError.dataNotFound))  
+                    completion(Result.failure(SAValidationError.dataNotFound))
                 }
                 return
             }
@@ -116,6 +115,6 @@ class NetworkRequest{
                 completion(.success(anyObjectImage))
             }
         }
-        imageTask.resume()
+        imageTask?.resume()
     }
 }
