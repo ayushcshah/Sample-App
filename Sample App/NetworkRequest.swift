@@ -75,6 +75,7 @@ class NetworkRequest{
     }
     
     func getImages(from url:URL, with completion: @escaping(Result<AnyObject, SAValidationError>) -> ()) {
+        var imageTask = NetworkRequest.networkRequest.imageTask
         if let task = imageTask {
             task.cancel()
         }
