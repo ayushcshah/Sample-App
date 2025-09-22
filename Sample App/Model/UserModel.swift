@@ -1,3 +1,4 @@
+```swift
 //
 //  UserModels.swift
 //  Sample App
@@ -7,7 +8,7 @@
 
 import Foundation
 
-struct UserResponse: Codable{
+struct UserResponse: Codable {
     let data: User
     let support: Support
     enum CodingKeys: String, CodingKey {
@@ -16,32 +17,34 @@ struct UserResponse: Codable{
     }
 }
 
-struct Support: Codable{
+struct Support: Codable {
     let url: String
     let text: String
 }
-	
+
 struct User: Codable {
-    var id :Int
+    var id: Int
     var email: String
     var firstName: String
+    var lastName: String
     var avatar: String
-    
+
     enum CodingKeys: String, CodingKey {
         case id
         case email
         case firstName = "first_name"
+        case lastName = "last_name"
         case avatar
     }
 }
 
 struct Users: Codable {
-    var page :Int
+    var page: Int
     var perPage: Int
     var total: Int
     var totalPages: Int
     var data: [User]
-    
+
     enum CodingKeys: String, CodingKey {
         case page
         case perPage = "per_page"
@@ -50,3 +53,4 @@ struct Users: Codable {
         case data
     }
 }
+```
