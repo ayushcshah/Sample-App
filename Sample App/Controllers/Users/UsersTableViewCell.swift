@@ -23,7 +23,7 @@ class UsersTableViewCell: UITableViewCell {
     
     func configureCell(with user: User) {
         self.firstNameLbl.text = user.firstName
-        self.lastNameLbl.text = user.lastName
+        // TODO: Implement Last name
         self.profilePicture.loadImageFrom(URL: user.avatar)
         self.user = user
     }

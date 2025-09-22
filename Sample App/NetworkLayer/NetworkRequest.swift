@@ -9,7 +9,7 @@ import Foundation
 
 class NetworkRequest{
     
-    let mainURL: String = "https://reqres.in/api/"
+    let mainURL: String = "http://127.0.0.1:5000/"
     let userURL: String = "users/"
     private var imageTask: URLSessionDataTask!
     
@@ -22,7 +22,11 @@ class NetworkRequest{
             completion(.failure(SAValidationError.invalidURL))
             return
         }
-        URLSession.shared.dataTask(with: url) { data, response, error in
+        // Add header
+        var request =  URLRequest(url: url)
+        request.setValue("reqres-free-v1", forHTTPHeaderField: "x-api-key")
+        
+        URLSession.shared.dataTask(with: request) { data, response, error in
             do {
                 if let error = error {
                     completion(.failure(error))
@@ -34,9 +38,8 @@ class NetworkRequest{
                 
                 let response: UserResponse = try JSONDecoder().decode(UserResponse.self,
                                                                       from: data)
-                print(response.user)
                 DispatchQueue.main.async {
-                    completion(.success(response.user))
+                    completion(.success(response.data))
                 }
             } catch{
                 completion(.failure(SAValidationError.keyNotFound))
@@ -50,7 +53,11 @@ class NetworkRequest{
             completion(.failure(SAValidationError.invalidURL))
             return
         }
-        URLSession.shared.dataTask(with: url) { data, response, error in
+        // Add header
+        var request =  URLRequest(url: url)
+        request.setValue("reqres-free-v1", forHTTPHeaderField: "x-api-key")
+        
+        URLSession.shared.dataTask(with: request) { data, response, error in
             
             
             if let error = error {

@@ -8,10 +8,10 @@
 import Foundation
 
 struct UserResponse: Codable{
-    let user: User
+    let data: User
     let support: Support
     enum CodingKeys: String, CodingKey {
-        case user = "data"
+        case data
         case support
     }
 }
@@ -25,14 +25,12 @@ struct User: Codable {
     var id :Int
     var email: String
     var firstName: String
-    var lastName: String
     var avatar: String
     
     enum CodingKeys: String, CodingKey {
         case id
         case email
         case firstName = "first_name"
-        case lastName = "last_name"
         case avatar
     }
 }
